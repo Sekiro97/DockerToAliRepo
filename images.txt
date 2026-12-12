@@ -86,5 +86,7 @@
 # xxl-job
 #xuxueli/xxl-job-admin:3.4.0
 
+osixia/keepalived:2.4.3
+
 #k8s的dns缓存服务
 registry.k8s.io/dns/k8s-dns-node-cache:1.26.8
